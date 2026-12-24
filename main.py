@@ -31,5 +31,7 @@ def main():
 if __name__ == "__main__":
     main()
 
+# Second revision Dec 24: ran locally, word plus note
+# inside the cap; output verified.
 # Revision pass Dec 24: one word, eight-word note, checked
 # against the 180 character cap; output unchanged.
